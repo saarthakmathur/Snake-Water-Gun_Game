@@ -1,0 +1,6 @@
+Round,Your Choice,Computer Choice,Result
+1,Snake,Water,Win
+2,Water,Water,Tie
+3,Gun,Snake,Win
+4,Snake,Snake,Tie
+5,Gun,Water,Lose
